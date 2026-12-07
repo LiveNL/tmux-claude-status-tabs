@@ -6,6 +6,8 @@
 
 Run five Claude sessions in five windows and you spend your day guessing which tab wants you. This makes the bar answer it at a glance.
 
+Write-up: [Claude Code session status in your tmux tab bar](https://jordiwippert.nl/posts/2026-08-31-tmux-claude-status-tabs/)
+
 ## The states
 
 **running** — the spinner ticks while Claude works
